@@ -32,6 +32,12 @@
 - **2026-02-03** ⚡ Integrated vLLM for local LLM support and improved natural language task scheduling!
 - **2026-02-02** 🎉 nanobot officially launched! Welcome to try 🐈 nanobot!
 
+## Core Content (5-minute map)
+
+If you want a fast architecture overview before diving into all features, read:
+
+- [`CORE_CONTENT.md`](./CORE_CONTENT.md) — concise map of runtime flow, core modules, config, and extension points
+
 ## Key Features of nanobot:
 
 🪶 **Ultra-Lightweight**: Just ~4,000 lines of core agent code — 99% smaller than Clawdbot.
